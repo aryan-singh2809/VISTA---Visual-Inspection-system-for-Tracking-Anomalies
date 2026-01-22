@@ -1,0 +1,6 @@
+# Project ID is loaded from environment variable for security
+# Set SUPABASE_PROJECT_ID in your .env file
+project_id = "$SUPABASE_PROJECT_ID"
+
+[functions.classify-defect]
+verify_jwt = false
